@@ -226,5 +226,4 @@ def manager():
                     print("Noto‘g‘ri tanlov!")
         else:
             print("Noto‘g‘ri tanlov!")
-
 manager()
